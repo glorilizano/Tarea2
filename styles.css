@@ -1,0 +1,71 @@
+header {
+    background: #4a74ff;
+    background: linear-gradient(96deg, rgba(74, 116, 255, 1) 0%, #320079 100%);
+    text-align: center;
+} 
+
+html {
+    background: #EDF2FB;
+}
+
+footer, footer p {
+    font-family: "Montserrat", sans-serif;
+    background: #320079;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-family: "inter", sans-serif;
+    font-style: bold;
+    color: white;
+}
+
+h2 {
+    font-family: "inter", sans-serif;
+    font-style: bold;
+    color: #332dca;
+    border-bottom: 3px solid #9cb3ff; 
+    padding-bottom: 5px;
+}
+
+.subtitulo {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    text-transform: uppercase;
+    color: white;
+}
+
+#acerca p, #habilidades li, #educacion li, #contacto li {
+    font-family: "montserrat", sans-serif;
+    font-size: 17px;
+    font-weight: 450;
+    color: black;
+}
+
+#acerca, #habilidades, #educacion, #contacto {
+    width: 45%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    border: 3px solid #4500a6;     
+    border-radius: 12px; 
+    background-color: white;
+}
+
+img {
+    border-radius: 30px;
+}
+
+#habilidades ul::first-line {
+    font-weight: bold;
+}
+
+#educacion li:nth-child(3) {
+    color: rgb(56, 0, 96);
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
